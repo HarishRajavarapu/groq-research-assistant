@@ -81,7 +81,7 @@ groq-research-assistant/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/groq-research-assistant.git
+git clone https://github.com/HarishRajavarapu/groq-research-assistant.git
 cd groq-research-assistant
 ```
 
