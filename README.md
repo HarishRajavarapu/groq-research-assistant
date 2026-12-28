@@ -68,6 +68,11 @@ groq-research-assistant/
 │
 └── docs/
     └── architecture.md
+├── screenshots/
+│   ├── 01-ai-agent-research.png
+│   ├── 02-web-search.png
+│   ├── 03-calculator.png
+│   └── 04-performance-metrics.png
 ```
 
 ## Requirements
@@ -196,4 +201,18 @@ Experimental cache results and configured cost assumptions are documented in:
 - `reports/cache_performance.md`
 - `reports/cost_analysis.md`
 
-Cache measurements are provider-reported observations. Missing metadata is classified as
+Cache measurements are provider-reported observations. Requests without cache metadata are classified as unavailable rather than cache misses. These measurements do not represent Anthropic's native prompt caching.
+
+## 📸 Project Screenshots
+
+### 1. AI Agent Research
+![AI Agent Research](screenshots/01-ai-agent-research.png)
+
+### 2. Web Search Tool
+![Web Search](screenshots/02-web-search.png)
+
+### 3. Calculator Tool
+![Calculator](screenshots/03-calculator.png)
+
+### 4. Performance Metrics
+![Performance Metrics](screenshots/04-performance-metrics.png)
