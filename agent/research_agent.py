@@ -115,9 +115,8 @@ class ResearchAgent:
                 model=self.model,
                 messages=messages,
                 tools=TOOLS,
-                tool_choice=(
-                    "required" if iteration == 0 else "auto"
-                ),
+                tool_choice="auto",
+                
                 max_completion_tokens=MAX_TOKENS,
                 temperature=TEMPERATURE
             )
