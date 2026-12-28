@@ -1,0 +1,39 @@
+
+[
+  {
+    "id": 1,
+    "topic": "Artificial Intelligence",
+    "title": "What is Artificial Intelligence?",
+    "content": "Artificial Intelligence is a field of computer science focused on developing systems that can perform tasks that normally require human intelligence, including reasoning, learning, problem-solving, and decision-making."
+  },
+  {
+    "id": 2,
+    "topic": "Machine Learning",
+    "title": "What is Machine Learning?",
+    "content": "Machine Learning is a subset of Artificial Intelligence that enables computer systems to learn patterns from data and improve their performance without being explicitly programmed for every task."
+  },
+  {
+    "id": 3,
+    "topic": "Large Language Models",
+    "title": "What are Large Language Models?",
+    "content": "Large Language Models are AI models trained on large amounts of text data. They can understand and generate human-like text, summarize information, answer questions, and assist with reasoning tasks."
+  },
+  {
+    "id": 4,
+    "topic": "AI Agents",
+    "title": "What is an AI Agent?",
+    "content": "An AI Agent is a system that uses an AI model to understand a goal, make decisions, use tools, observe results, and perform multiple steps to complete a task."
+  },
+  {
+    "id": 5,
+    "topic": "Prompt Engineering",
+    "title": "What is Prompt Engineering?",
+    "content": "Prompt Engineering is the process of designing and improving instructions given to AI models to obtain more relevant, accurate, and useful outputs."
+  },
+  {
+    "id": 6,
+    "topic": "Retrieval-Augmented Generation",
+    "title": "What is RAG?",
+    "content": "Retrieval-Augmented Generation combines information retrieval with text generation. It retrieves relevant information from an external knowledge source and provides that information to a language model to generate grounded answers."
+  }
+]
